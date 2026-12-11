@@ -7,6 +7,8 @@ is /output; locally it falls back to /output too. Stdlib only.
 The prediction is specific enough to be proven wrong by Dec 2027:
 agents signing more Bitcoin transactions than humans, yet still
 asking a human before larger spends. That tension is the point.
+Revision after the first gate test: wording kept, gate rechecked
+at 130 of 200 characters, so the line ships exactly as written.
 """
 
 import os
